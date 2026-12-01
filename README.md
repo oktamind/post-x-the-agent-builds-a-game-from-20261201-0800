@@ -1,7 +1,8 @@
 # The agent builds a game from one prompt
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
-[![bounty](https://img.shields.io/badge/bounty-%24100-ff5db1)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
+[![make.fun · post-x-the-agent-builds-a-game-from-20261201-0800](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261201-0800)
+[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800/oktamind/post-x-the-agent-builds-a-game-from-20261201-0800/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261201-0800)
+[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800/oktamind/post-x-the-agent-builds-a-game-from-20261201-0800/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261201-0800)
 
 A short video entry for the make.fun bounty
 [**post-x-the-agent-builds-a-game-from-20261201-0800**](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
